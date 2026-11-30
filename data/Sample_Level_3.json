@@ -1,24 +1,24 @@
 {
-    "id": 57436521,
-    "name": "Sample Level 3",
-    "author": "Different Publisher",
-    "creators": ["Solo_Creator"],
-    "verifier": "Solo_Creator",
+    "id": 9063,
+    "name": "Nope",
+    "author": "Nope",
+    "creators": ["Nope"],
+    "verifier": "Nope",
     "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
-    "percentToQualify": "100",
-    "password": "46290",
+    "percentToQualify": "69",
+    "password": "9063",
     "records": [
         {
-            "user": "Sample_Victor_1",
+            "user": "Bomboclat",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 360
+            "percent": 77,
+            "hz": 60
         },
         {
-            "user": "Sample_Victor_2",
+            "user": "Danny Bob ",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 120
+            "percent": 83,
+            "hz": 60
         }
     ]
 }
